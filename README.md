@@ -115,6 +115,7 @@ cd backend && npm run seed   # vuelvo a los datos de ejemplo antes de una demost
 | Administración | admin@agrovalle.do | Admin2026! |
 | Administración (Prof. Edian Franklin Franco De los Santos) | edian.franco@agrovalle.do | ProfesorINF516! |
 | Administración (Hugo) | hugo@agrovalle.do | HugoGrupo9! |
+| Administración (Javier) | jlora@agrovalle.do | JavierGrupo9! |
 
 Estas cuentas también aparecen como botones en la pantalla de inicio de sesión.
 

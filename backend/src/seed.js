@@ -11,7 +11,7 @@ const haceDias = (n) => new Date(hoy.getTime() - n * 86400000).toISOString();
 export function crearDatosIniciales() {
   return {
     // Guardo los contadores para generar ids nuevos sin repetir.
-    secuencias: { usuarios: 8, rubros: 8, centros: 5, ofertas: 8, pedidos: 3, transportes: 2, historial: 6 },
+    secuencias: { usuarios: 9, rubros: 8, centros: 5, ofertas: 8, pedidos: 3, transportes: 2, historial: 6 },
 
     // ENTIDAD 1: usuarios. Cada uno tiene un rol que define qué puede hacer en la API.
     usuarios: [
@@ -21,9 +21,10 @@ export function crearDatosIniciales() {
       { id: 4, nombre: 'Colmado La Esperanza', correo: 'comprador@agrovalle.do', rol: 'comprador', telefono: '809-685-4455', municipio: 'Santo Domingo Este', clave: hashClave('Compra2026!') },
       { id: 5, nombre: 'Ramón Ogando (camión 5 ton)', correo: 'transportista@agrovalle.do', rol: 'transportista', telefono: '829-410-6677', municipio: 'San Juan de la Maguana', clave: hashClave('Ruta2026!') },
       { id: 6, nombre: 'Supermercado El Valle', correo: 'supervalle@agrovalle.do', rol: 'comprador', telefono: '809-557-8899', municipio: 'San Juan de la Maguana', clave: hashClave('Compra2026!') },
-      // Cuentas de administración para el profesor (para que pruebe todo el sistema) y para mi compañero Hugo.
+      // Cuentas de administración: una para el profesor (para que pruebe todo el sistema) y una para cada integrante del grupo.
       { id: 7, nombre: 'Edian Franklin Franco De los Santos', correo: 'edian.franco@agrovalle.do', rol: 'admin', telefono: '', municipio: 'Santo Domingo', clave: hashClave('ProfesorINF516!') },
-      { id: 8, nombre: 'Hugo Sdarllin García Pérez', correo: 'hugo@agrovalle.do', rol: 'admin', telefono: '', municipio: 'Santo Domingo', clave: hashClave('HugoGrupo9!') }
+      { id: 8, nombre: 'Hugo Sdarllin García Pérez', correo: 'hugo@agrovalle.do', rol: 'admin', telefono: '', municipio: 'Santo Domingo', clave: hashClave('HugoGrupo9!') },
+      { id: 9, nombre: 'Javier De Jesús Lora Brea', correo: 'jlora@agrovalle.do', rol: 'admin', telefono: '', municipio: 'Santo Domingo Este', clave: hashClave('JavierGrupo9!') }
     ],
 
     // ENTIDAD 2: rubros agrícolas típicos de la región.
