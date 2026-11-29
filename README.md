@@ -6,7 +6,7 @@ Proyecto Final de **Programación III (INF-516 / INF5160-18)**, UASD. Profesor: 
 | Integrante | Matrícula |
 |---|---|
 | Javier De Jesús Lora Brea | DF-3328 |
-| Hugo Sdarllin García Pérez | _(completar)_ |
+| Hugo Sdarllin García Pérez | 100492061|
 
 ## Recorrido del proyecto (entregas del semestre)
 
