@@ -117,7 +117,7 @@ cd backend && npm run seed   # vuelvo a los datos de ejemplo antes de una demost
 | Administración (Hugo) | hugo@agrovalle.do | HugoGrupo9! |
 | Administración (Javier) | jlora@agrovalle.do | JavierGrupo9! |
 
-Estas cuentas también aparecen como botones en la pantalla de inicio de sesión.
+Las cuentas de productor, comprador, transportista y administración general también aparecen como botones en la pantalla de inicio de sesión.
 
 ## Despliegue
 
@@ -126,8 +126,6 @@ El proyecto está preparado para desplegarse como **un solo servicio web** en Re
 - **Build command:** `npm run build`
 - **Start command:** `npm start`
 - **Variables de entorno:** `JWT_SECRET` (un texto largo y secreto). El puerto `PORT` lo asigna el hosting.
-
-Los pasos detallados para GitHub, las etiquetas por hito y Render están en **COMO-SUBIR.md**.
 
 Enlace de la aplicación desplegada: **https://agrovalle.onrender.com** (plan gratis de Render: si estuvo inactiva, la primera carga tarda unos 50 segundos)
 Repositorio: https://github.com/jlora01/agrovalle
