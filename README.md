@@ -229,7 +229,7 @@ Authorization: Bearer <token del comprador>
 
 El productor elige una foto en el formulario. Antes de enviarla, el navegador la reduce a un máximo de 900 px en JPEG (una foto de celular de 4 MB baja a unos 150 KB), así se sube rápido aunque la señal del campo sea mala. La envío en el campo `imagen` como *data URL* en base64. La API acepta solo JPG, PNG o WebP de máximo 600 KB, guarda el archivo en `backend/uploads/ofertas/` y devuelve `imagenUrl` (por ejemplo `/uploads/ofertas/oferta-9-1764380000000.jpg`). Si la oferta no tiene foto, la tarjeta muestra un ícono del rubro.
 
-### Reglas de negocio que implementé
+### Reglas de negocio que implementamos
 
 - Un pedido descuenta la cantidad de la oferta de inmediato, para que dos compradores no reserven la misma mercancía. Si se cancela, la cantidad vuelve a la oferta.
 - Los pedidos siguen estados válidos: `pendiente → confirmado → entregado`, o `cancelado`. Un cambio inválido responde 400.
