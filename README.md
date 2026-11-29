@@ -113,6 +113,8 @@ cd backend && npm run seed   # vuelvo a los datos de ejemplo antes de una demost
 | Comprador | comprador@agrovalle.do | Compra2026! |
 | Transportista | transportista@agrovalle.do | Ruta2026! |
 | Administración | admin@agrovalle.do | Admin2026! |
+| Administración (Prof. Edian Franklin Franco De los Santos) | edian.franco@agrovalle.do | ProfesorINF516! |
+| Administración (Hugo) | hugo@agrovalle.do | HugoGrupo9! |
 
 Estas cuentas también aparecen como botones en la pantalla de inicio de sesión.
 

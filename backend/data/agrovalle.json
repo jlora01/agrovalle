@@ -1,6 +1,6 @@
 {
   "secuencias": {
-    "usuarios": 6,
+    "usuarios": 8,
     "rubros": 8,
     "centros": 5,
     "ofertas": 8,
@@ -16,7 +16,7 @@
       "rol": "admin",
       "telefono": "809-557-0000",
       "municipio": "San Juan de la Maguana",
-      "clave": "c81569aaa72608be04f4b2003f271ffa:07ec793593195045dd677b2e62dd455cbe0a0be2de724b57e35c78309cade00a"
+      "clave": "0f759cfa57f9bae0941eb680c5a7c55f:54941cb849460d17d90f7785a566c61da4c64e1db26e2597ba0bcb81ee87c99a"
     },
     {
       "id": 2,
@@ -25,7 +25,7 @@
       "rol": "productor",
       "telefono": "809-557-1122",
       "municipio": "Las Matas de Farfán",
-      "clave": "b9e93eebb5230dc5d63632c7f7b171f2:2af231f84ccf195fadb0eb5b20014a2991e5ab04ef40afdb6cd6cb1a743300a5"
+      "clave": "339afc0826ebd125eebdefd9c4b192bc:668489b699987cc1ca26820a91a955d7c5e082db1ba1d7c3f8628d963491e049"
     },
     {
       "id": 3,
@@ -34,7 +34,7 @@
       "rol": "productor",
       "telefono": "809-527-3344",
       "municipio": "El Cercado",
-      "clave": "0016856c709b28fd508413f3f398437d:4a238b54dd0766615bcfb16e168c6675ddbaec13cfb226b3aba3163f5da88307"
+      "clave": "76238113a793b1b2472c77789f719b38:cd404cc9de4e3bbd304e483c4c9ad2a4c8120e8de5c7147711ed4c6ae48de216"
     },
     {
       "id": 4,
@@ -43,7 +43,7 @@
       "rol": "comprador",
       "telefono": "809-685-4455",
       "municipio": "Santo Domingo Este",
-      "clave": "246f9d974f439dae50624c1dea7dfe8d:913b89c6662bedfd3ef3066602fa472b33c2c68991d53a7b4ef98aaf49475439"
+      "clave": "36041a78423db72d07856284518857b5:0e246262a0acd54838dd4724d79b3a33faed6ba273475247a92303404f08ddc3"
     },
     {
       "id": 5,
@@ -52,7 +52,7 @@
       "rol": "transportista",
       "telefono": "829-410-6677",
       "municipio": "San Juan de la Maguana",
-      "clave": "40327d4339b576572abf763cbf692bd8:36deb651f8c0ac074e7f1659647a62f222470b439c0477e6fa6c9a4b368e8f4c"
+      "clave": "cb168f2c5ff340e7ee3e276e99b7ec2d:c37fa9d156896d94d92ad808b5868bbe0ca6fb40e9e7461d81c18e7355165b45"
     },
     {
       "id": 6,
@@ -61,7 +61,25 @@
       "rol": "comprador",
       "telefono": "809-557-8899",
       "municipio": "San Juan de la Maguana",
-      "clave": "51e031c68c0c4c9004a655ea5bf4e804:fb996fa5856ad281253d3a236896343725c3cb79f8e7a9f91f34ceee04c5fc03"
+      "clave": "2a923b98fca3525c39dccd4139d39875:a9e1709554884b13a234ff69d879de13b8eec5e87b76cef4b9079a1711579cd4"
+    },
+    {
+      "id": 7,
+      "nombre": "Edian Franklin Franco De los Santos",
+      "correo": "edian.franco@agrovalle.do",
+      "rol": "admin",
+      "telefono": "",
+      "municipio": "Santo Domingo",
+      "clave": "648bf47bc7ac118fa2f43e506a4c3890:1b996ff0da023b0c2da445c1f6b75171cb2115f5468518b0b8eb08dc685e6221"
+    },
+    {
+      "id": 8,
+      "nombre": "Hugo Sdarllin García Pérez",
+      "correo": "hugo@agrovalle.do",
+      "rol": "admin",
+      "telefono": "",
+      "municipio": "Santo Domingo",
+      "clave": "622cd9d74c311141143f935a93278fb5:50a4385d1544819460ba0d276c03a38c3fbf0a41c9bda619653ac59ed53b0120"
     }
   ],
   "rubros": [
@@ -178,7 +196,7 @@
       "lng": -71.51,
       "descripcion": "Habichuela roja recién cosechada, secada al sol.",
       "estado": "disponible",
-      "creadaEn": "2026-11-27T01:18:39.701Z"
+      "creadaEn": "2026-11-27T02:41:56.993Z"
     },
     {
       "id": 2,
@@ -194,7 +212,7 @@
       "lng": -71.52,
       "descripcion": "Maíz seco en grano, ideal para molino o pienso.",
       "estado": "disponible",
-      "creadaEn": "2026-11-25T01:18:39.701Z"
+      "creadaEn": "2026-11-25T02:41:56.993Z"
     },
     {
       "id": 3,
@@ -210,7 +228,7 @@
       "lng": -71.52,
       "descripcion": "Guandul verde en vaina, cosecha de esta semana.",
       "estado": "disponible",
-      "creadaEn": "2026-11-28T01:18:39.701Z"
+      "creadaEn": "2026-11-28T02:41:56.993Z"
     },
     {
       "id": 4,
@@ -226,7 +244,7 @@
       "lng": -71.515,
       "descripcion": "Batata morada de buen tamaño.",
       "estado": "disponible",
-      "creadaEn": "2026-11-26T01:18:39.701Z"
+      "creadaEn": "2026-11-26T02:41:56.993Z"
     },
     {
       "id": 5,
@@ -242,7 +260,7 @@
       "lng": -71.23,
       "descripcion": "Maní en cáscara, limpio.",
       "estado": "disponible",
-      "creadaEn": "2026-11-23T01:18:39.701Z"
+      "creadaEn": "2026-11-23T02:41:56.993Z"
     },
     {
       "id": 6,
@@ -258,7 +276,7 @@
       "lng": -71.7,
       "descripcion": "Ají cubanela fresco en cajas de 25 lb.",
       "estado": "disponible",
-      "creadaEn": "2026-11-28T01:18:39.701Z"
+      "creadaEn": "2026-11-28T02:41:56.993Z"
     },
     {
       "id": 7,
@@ -274,7 +292,7 @@
       "lng": -71.33,
       "descripcion": "Yuca blanca, se cosecha por encargo.",
       "estado": "disponible",
-      "creadaEn": "2026-11-24T01:18:39.701Z"
+      "creadaEn": "2026-11-24T02:41:56.993Z"
     },
     {
       "id": 8,
@@ -290,7 +308,7 @@
       "lng": -71.24,
       "descripcion": "Auyama criolla.",
       "estado": "agotada",
-      "creadaEn": "2026-11-20T01:18:39.701Z"
+      "creadaEn": "2026-11-20T02:41:56.993Z"
     }
   ],
   "pedidos": [
@@ -302,7 +320,7 @@
       "total": 24000,
       "destino": "Santo Domingo Este",
       "estado": "entregado",
-      "creadoEn": "2026-11-21T01:18:39.701Z"
+      "creadoEn": "2026-11-21T02:41:56.993Z"
     },
     {
       "id": 2,
@@ -312,7 +330,7 @@
       "total": 195000,
       "destino": "San Juan de la Maguana",
       "estado": "confirmado",
-      "creadoEn": "2026-11-28T01:18:39.701Z"
+      "creadoEn": "2026-11-28T02:41:56.993Z"
     },
     {
       "id": 3,
@@ -322,7 +340,7 @@
       "total": 44000,
       "destino": "Santo Domingo Este",
       "estado": "pendiente",
-      "creadoEn": "2026-11-29T01:18:39.701Z"
+      "creadoEn": "2026-11-29T02:41:56.993Z"
     }
   ],
   "transportes": [
@@ -352,7 +370,7 @@
       "entidadId": 1,
       "accion": "creado",
       "usuarioId": 4,
-      "fecha": "2026-11-21T01:18:39.701Z"
+      "fecha": "2026-11-21T02:41:56.993Z"
     },
     {
       "id": 2,
@@ -360,7 +378,7 @@
       "entidadId": 1,
       "accion": "confirmado",
       "usuarioId": 3,
-      "fecha": "2026-11-21T01:18:39.701Z"
+      "fecha": "2026-11-21T02:41:56.993Z"
     },
     {
       "id": 3,
@@ -368,7 +386,7 @@
       "entidadId": 1,
       "accion": "asignado",
       "usuarioId": 5,
-      "fecha": "2026-11-22T01:18:39.701Z"
+      "fecha": "2026-11-22T02:41:56.993Z"
     },
     {
       "id": 4,
@@ -376,7 +394,7 @@
       "entidadId": 1,
       "accion": "entregado",
       "usuarioId": 5,
-      "fecha": "2026-11-23T01:18:39.701Z"
+      "fecha": "2026-11-23T02:41:56.993Z"
     },
     {
       "id": 5,
@@ -384,7 +402,7 @@
       "entidadId": 2,
       "accion": "confirmado",
       "usuarioId": 2,
-      "fecha": "2026-11-28T01:18:39.701Z"
+      "fecha": "2026-11-28T02:41:56.993Z"
     },
     {
       "id": 6,
@@ -392,7 +410,7 @@
       "entidadId": 3,
       "accion": "creado",
       "usuarioId": 4,
-      "fecha": "2026-11-29T01:18:39.701Z"
+      "fecha": "2026-11-29T02:41:56.993Z"
     }
   ]
 }
