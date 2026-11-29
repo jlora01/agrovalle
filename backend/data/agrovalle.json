@@ -1,0 +1,398 @@
+{
+  "secuencias": {
+    "usuarios": 6,
+    "rubros": 8,
+    "centros": 5,
+    "ofertas": 8,
+    "pedidos": 3,
+    "transportes": 2,
+    "historial": 6
+  },
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Administración AgroValle",
+      "correo": "admin@agrovalle.do",
+      "rol": "admin",
+      "telefono": "809-557-0000",
+      "municipio": "San Juan de la Maguana",
+      "clave": "c81569aaa72608be04f4b2003f271ffa:07ec793593195045dd677b2e62dd455cbe0a0be2de724b57e35c78309cade00a"
+    },
+    {
+      "id": 2,
+      "nombre": "Julián Encarnación",
+      "correo": "productor@agrovalle.do",
+      "rol": "productor",
+      "telefono": "809-557-1122",
+      "municipio": "Las Matas de Farfán",
+      "clave": "b9e93eebb5230dc5d63632c7f7b171f2:2af231f84ccf195fadb0eb5b20014a2991e5ab04ef40afdb6cd6cb1a743300a5"
+    },
+    {
+      "id": 3,
+      "nombre": "Rosa Montero",
+      "correo": "rosa@agrovalle.do",
+      "rol": "productor",
+      "telefono": "809-527-3344",
+      "municipio": "El Cercado",
+      "clave": "0016856c709b28fd508413f3f398437d:4a238b54dd0766615bcfb16e168c6675ddbaec13cfb226b3aba3163f5da88307"
+    },
+    {
+      "id": 4,
+      "nombre": "Colmado La Esperanza",
+      "correo": "comprador@agrovalle.do",
+      "rol": "comprador",
+      "telefono": "809-685-4455",
+      "municipio": "Santo Domingo Este",
+      "clave": "246f9d974f439dae50624c1dea7dfe8d:913b89c6662bedfd3ef3066602fa472b33c2c68991d53a7b4ef98aaf49475439"
+    },
+    {
+      "id": 5,
+      "nombre": "Ramón Ogando (camión 5 ton)",
+      "correo": "transportista@agrovalle.do",
+      "rol": "transportista",
+      "telefono": "829-410-6677",
+      "municipio": "San Juan de la Maguana",
+      "clave": "40327d4339b576572abf763cbf692bd8:36deb651f8c0ac074e7f1659647a62f222470b439c0477e6fa6c9a4b368e8f4c"
+    },
+    {
+      "id": 6,
+      "nombre": "Supermercado El Valle",
+      "correo": "supervalle@agrovalle.do",
+      "rol": "comprador",
+      "telefono": "809-557-8899",
+      "municipio": "San Juan de la Maguana",
+      "clave": "51e031c68c0c4c9004a655ea5bf4e804:fb996fa5856ad281253d3a236896343725c3cb79f8e7a9f91f34ceee04c5fc03"
+    }
+  ],
+  "rubros": [
+    {
+      "id": 1,
+      "nombre": "Habichuela roja",
+      "unidad": "quintal"
+    },
+    {
+      "id": 2,
+      "nombre": "Maíz",
+      "unidad": "quintal"
+    },
+    {
+      "id": 3,
+      "nombre": "Guandul",
+      "unidad": "saco"
+    },
+    {
+      "id": 4,
+      "nombre": "Batata",
+      "unidad": "quintal"
+    },
+    {
+      "id": 5,
+      "nombre": "Yuca",
+      "unidad": "quintal"
+    },
+    {
+      "id": 6,
+      "nombre": "Maní",
+      "unidad": "quintal"
+    },
+    {
+      "id": 7,
+      "nombre": "Ají cubanela",
+      "unidad": "caja"
+    },
+    {
+      "id": 8,
+      "nombre": "Auyama",
+      "unidad": "unidad"
+    }
+  ],
+  "centros": [
+    {
+      "id": 1,
+      "nombre": "Centro de Acopio San Juan",
+      "municipio": "San Juan de la Maguana",
+      "provincia": "San Juan",
+      "lat": 18.8056,
+      "lng": -71.229,
+      "capacidadQuintales": 5000,
+      "ocupadoQuintales": 1850,
+      "telefono": "809-557-2000"
+    },
+    {
+      "id": 2,
+      "nombre": "Acopio Las Matas de Farfán",
+      "municipio": "Las Matas de Farfán",
+      "provincia": "San Juan",
+      "lat": 18.8733,
+      "lng": -71.5167,
+      "capacidadQuintales": 2500,
+      "ocupadoQuintales": 900,
+      "telefono": "809-527-2100"
+    },
+    {
+      "id": 3,
+      "nombre": "Almacén Comendador",
+      "municipio": "Comendador",
+      "provincia": "Elías Piña",
+      "lat": 18.8764,
+      "lng": -71.7044,
+      "capacidadQuintales": 1800,
+      "ocupadoQuintales": 1500,
+      "telefono": "809-527-0300"
+    },
+    {
+      "id": 4,
+      "nombre": "Acopio El Cercado",
+      "municipio": "El Cercado",
+      "provincia": "San Juan",
+      "lat": 18.7272,
+      "lng": -71.5183,
+      "capacidadQuintales": 1500,
+      "ocupadoQuintales": 300,
+      "telefono": "809-527-4400"
+    },
+    {
+      "id": 5,
+      "nombre": "Centro Vallejuelo",
+      "municipio": "Vallejuelo",
+      "provincia": "San Juan",
+      "lat": 18.6564,
+      "lng": -71.3325,
+      "capacidadQuintales": 1200,
+      "ocupadoQuintales": 200,
+      "telefono": "809-527-5500"
+    }
+  ],
+  "ofertas": [
+    {
+      "id": 1,
+      "productorId": 2,
+      "rubroId": 1,
+      "centroId": 2,
+      "cantidad": 120,
+      "precioUnidad": 6500,
+      "disponibleHasta": "2026-12-09",
+      "provincia": "San Juan",
+      "municipio": "Las Matas de Farfán",
+      "lat": 18.875,
+      "lng": -71.51,
+      "descripcion": "Habichuela roja recién cosechada, secada al sol.",
+      "estado": "disponible",
+      "creadaEn": "2026-11-27T01:18:39.701Z"
+    },
+    {
+      "id": 2,
+      "productorId": 2,
+      "rubroId": 2,
+      "centroId": 2,
+      "cantidad": 300,
+      "precioUnidad": 1800,
+      "disponibleHasta": "2026-12-14",
+      "provincia": "San Juan",
+      "municipio": "Las Matas de Farfán",
+      "lat": 18.87,
+      "lng": -71.52,
+      "descripcion": "Maíz seco en grano, ideal para molino o pienso.",
+      "estado": "disponible",
+      "creadaEn": "2026-11-25T01:18:39.701Z"
+    },
+    {
+      "id": 3,
+      "productorId": 3,
+      "rubroId": 3,
+      "centroId": 4,
+      "cantidad": 80,
+      "precioUnidad": 2200,
+      "disponibleHasta": "2026-12-04",
+      "provincia": "San Juan",
+      "municipio": "El Cercado",
+      "lat": 18.73,
+      "lng": -71.52,
+      "descripcion": "Guandul verde en vaina, cosecha de esta semana.",
+      "estado": "disponible",
+      "creadaEn": "2026-11-28T01:18:39.701Z"
+    },
+    {
+      "id": 4,
+      "productorId": 3,
+      "rubroId": 4,
+      "centroId": 4,
+      "cantidad": 60,
+      "precioUnidad": 1500,
+      "disponibleHasta": "2026-12-06",
+      "provincia": "San Juan",
+      "municipio": "El Cercado",
+      "lat": 18.725,
+      "lng": -71.515,
+      "descripcion": "Batata morada de buen tamaño.",
+      "estado": "disponible",
+      "creadaEn": "2026-11-26T01:18:39.701Z"
+    },
+    {
+      "id": 5,
+      "productorId": 2,
+      "rubroId": 6,
+      "centroId": 1,
+      "cantidad": 40,
+      "precioUnidad": 5200,
+      "disponibleHasta": "2026-12-19",
+      "provincia": "San Juan",
+      "municipio": "San Juan de la Maguana",
+      "lat": 18.81,
+      "lng": -71.23,
+      "descripcion": "Maní en cáscara, limpio.",
+      "estado": "disponible",
+      "creadaEn": "2026-11-23T01:18:39.701Z"
+    },
+    {
+      "id": 6,
+      "productorId": 3,
+      "rubroId": 7,
+      "centroId": 3,
+      "cantidad": 90,
+      "precioUnidad": 950,
+      "disponibleHasta": "2026-12-03",
+      "provincia": "Elías Piña",
+      "municipio": "Comendador",
+      "lat": 18.877,
+      "lng": -71.7,
+      "descripcion": "Ají cubanela fresco en cajas de 25 lb.",
+      "estado": "disponible",
+      "creadaEn": "2026-11-28T01:18:39.701Z"
+    },
+    {
+      "id": 7,
+      "productorId": 2,
+      "rubroId": 5,
+      "centroId": 5,
+      "cantidad": 150,
+      "precioUnidad": 1100,
+      "disponibleHasta": "2026-12-11",
+      "provincia": "San Juan",
+      "municipio": "Vallejuelo",
+      "lat": 18.655,
+      "lng": -71.33,
+      "descripcion": "Yuca blanca, se cosecha por encargo.",
+      "estado": "disponible",
+      "creadaEn": "2026-11-24T01:18:39.701Z"
+    },
+    {
+      "id": 8,
+      "productorId": 3,
+      "rubroId": 8,
+      "centroId": 1,
+      "cantidad": 0,
+      "precioUnidad": 120,
+      "disponibleHasta": "2026-12-01",
+      "provincia": "San Juan",
+      "municipio": "San Juan de la Maguana",
+      "lat": 18.8,
+      "lng": -71.24,
+      "descripcion": "Auyama criolla.",
+      "estado": "agotada",
+      "creadaEn": "2026-11-20T01:18:39.701Z"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": 1,
+      "ofertaId": 8,
+      "compradorId": 4,
+      "cantidad": 200,
+      "total": 24000,
+      "destino": "Santo Domingo Este",
+      "estado": "entregado",
+      "creadoEn": "2026-11-21T01:18:39.701Z"
+    },
+    {
+      "id": 2,
+      "ofertaId": 1,
+      "compradorId": 6,
+      "cantidad": 30,
+      "total": 195000,
+      "destino": "San Juan de la Maguana",
+      "estado": "confirmado",
+      "creadoEn": "2026-11-28T01:18:39.701Z"
+    },
+    {
+      "id": 3,
+      "ofertaId": 3,
+      "compradorId": 4,
+      "cantidad": 20,
+      "total": 44000,
+      "destino": "Santo Domingo Este",
+      "estado": "pendiente",
+      "creadoEn": "2026-11-29T01:18:39.701Z"
+    }
+  ],
+  "transportes": [
+    {
+      "id": 1,
+      "pedidoId": 1,
+      "transportistaId": 5,
+      "origen": "Centro de Acopio San Juan",
+      "destino": "Santo Domingo Este",
+      "fechaSalida": "2026-11-22",
+      "estado": "entregado"
+    },
+    {
+      "id": 2,
+      "pedidoId": 2,
+      "transportistaId": null,
+      "origen": "Acopio Las Matas de Farfán",
+      "destino": "San Juan de la Maguana",
+      "fechaSalida": "2026-11-30",
+      "estado": "sin_asignar"
+    }
+  ],
+  "historial": [
+    {
+      "id": 1,
+      "entidad": "pedido",
+      "entidadId": 1,
+      "accion": "creado",
+      "usuarioId": 4,
+      "fecha": "2026-11-21T01:18:39.701Z"
+    },
+    {
+      "id": 2,
+      "entidad": "pedido",
+      "entidadId": 1,
+      "accion": "confirmado",
+      "usuarioId": 3,
+      "fecha": "2026-11-21T01:18:39.701Z"
+    },
+    {
+      "id": 3,
+      "entidad": "transporte",
+      "entidadId": 1,
+      "accion": "asignado",
+      "usuarioId": 5,
+      "fecha": "2026-11-22T01:18:39.701Z"
+    },
+    {
+      "id": 4,
+      "entidad": "transporte",
+      "entidadId": 1,
+      "accion": "entregado",
+      "usuarioId": 5,
+      "fecha": "2026-11-23T01:18:39.701Z"
+    },
+    {
+      "id": 5,
+      "entidad": "pedido",
+      "entidadId": 2,
+      "accion": "confirmado",
+      "usuarioId": 2,
+      "fecha": "2026-11-28T01:18:39.701Z"
+    },
+    {
+      "id": 6,
+      "entidad": "pedido",
+      "entidadId": 3,
+      "accion": "creado",
+      "usuarioId": 4,
+      "fecha": "2026-11-29T01:18:39.701Z"
+    }
+  ]
+}

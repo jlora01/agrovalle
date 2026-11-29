@@ -1,0 +1,18 @@
+{
+  "name": "agrovalle-api",
+  "version": "1.0.0",
+  "description": "API REST de AgroValle - Proyecto Integrador INF-516 (Grupo 9, Caso 7 MercadoFrontera)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/reiniciar.js",
+    "test": "node --test test/api.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}

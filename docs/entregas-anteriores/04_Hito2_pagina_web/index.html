@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroValle - Del Campo al Mercado</title>
+    <!-- Google Fonts: Poppins (Bold for logo/headings) and Inter (for body text, common pairing) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- NAVEGACIÓN INICIAL -->
+    <header>
+        <div class="contenedor" id="navegacion-principal">
+            <img src="imagenes/logo_completo_horizontal.png" alt="Logo de AgroValle a color" style="height: 100px; width: auto;">
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#actores">Cómo Funciona</a></li>
+                    <li><a href="#ofertas">Ofertas Destacadas</a></li>
+                    <li><a href="#login" class="boton-principal">Iniciar Sesión</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECCIÓN: NOMBRE, REGIÓN, DESCRIPCIÓN E IMAGEN -->
+        <section id="inicio" class="hero contenedor">
+            <div class="hero-texto">
+                <span class="region">Región El Valle (San Juan / Elías Piña)</span>
+                <h1>Conectando la cosecha con el mercado a tiempo</h1>
+                <p><strong>El Problema:</strong> Productores, compradores y transportistas enfrentan pérdidas y viajes vacíos debido a la falta de información oportuna sobre la disponibilidad de rubros agrícolas. AgroValle centraliza la oferta y demanda para coordinar eficientemente la cadena de suministro, evitando que la cosecha pierda valor.</p>
+                <a href="#registro" class="boton-principal">Únete a la red</a>
+            </div>
+            <div class="hero-imagen">
+                <!-- Imagen placeholder de Unsplash simulando la región agrícola -->
+                <img src="imagenes/campos_agricolas_cosecha.jpg" alt="Campos agrícolas listos para la cosecha en un valle" class="img-contexto">
+            </div>
+        </section>
+
+        <!-- SECCIÓN: USUARIOS PRINCIPALES -->
+        <section id="actores" class="actores contenedor">
+            <h2>¿Quiénes forman AgroValle?</h2>
+            <div class="grid-actores">
+                <article class="tarjeta">
+                    <h3>🧑‍🌾 Productores</h3>
+                    <p>Pequeños y medianos agricultores que publican su cosecha disponible, cantidad y precio, ampliando su alcance más allá de sus contactos habituales.</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>🛒 Compradores</h3>
+                    <p>Dueños de colmados, supermercados y mayoristas que buscan abastecerse comparando ofertas en tiempo real y asegurando disponibilidad.</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>🚚 Transportistas</h3>
+                    <p>Conductores que consultan operaciones de traslado disponibles en su ruta para evitar viajes vacíos y optimizar su capacidad de carga.</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>🏭 Centros de Acopio</h3>
+                    <p>Almacenes que registran entradas y salidas, organizando el espacio y coordinando la consolidación antes de la distribución final.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: 3 FUNCIONALIDADES PRIORITARIAS -->
+        <section class="funcionalidades">
+            <div class="contenedor">
+                <h2>Funcionalidades Principales</h2>
+                <div class="lista-funcionalidades">
+                    
+                    <div class="funcion-item">
+                        <div class="funcion-icono">1</div>
+                        <div class="funcion-texto">
+                            <h3>Publicar disponibilidad de cosecha</h3>
+                            <p>Permite a los productores anunciar exactamente qué tienen, cuánto y hasta cuándo, evitando que la información quede en llamadas informales y llegando a nuevos clientes potenciales.</p>
+                        </div>
+                    </div>
+
+                    <div class="funcion-item">
+                        <div class="funcion-icono">2</div>
+                        <div class="funcion-texto">
+                            <h3>Buscar y filtrar ofertas</h3>
+                            <p>Los compradores pueden buscar rubros específicos filtrando por cantidad, región y precio, reduciendo el tiempo de búsqueda y permitiendo comparar opciones rápidamente.</p>
+                        </div>
+                    </div>
+
+                    <div class="funcion-item">
+                        <div class="funcion-icono">3</div>
+                        <div class="funcion-texto">
+                            <h3>Gestionar operaciones de transporte</h3>
+                            <p>Muestra a los transportistas las cargas disponibles asociadas a transacciones confirmadas, permitiéndoles planificar rutas eficientes y evitar regresar con el camión vacío.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+   <footer style="text-align: center; padding: 40px 20px;">
+        <div class="contenedor">
+            <!-- Logotipo en negativo integrado desde la carpeta imagenes -->
+            <img src="imagenes/logo_completo_Horizontal_Negativo_SF.png" alt="Logo de AgroValle en negativo" style="height: 100px; width: auto; margin-bottom: 15px;">
+            <p>AgroValle - Del campo al mercado. Proyecto Integrador Programación III (UASD).</p>
+            <p>Grupo 9 - Caso 7: Mercado Frontera (El Valle).</p>
+        </div>
+    </footer>
+
+</body>
+</html>

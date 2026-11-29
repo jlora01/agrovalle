@@ -1,0 +1,20 @@
+Aquí pongo una foto real de cada rubro. La app la muestra en las ofertas que no tienen foto propia.
+Los nombres tienen que ser exactamente estos (en minúscula, formato .jpg):
+
+  habichuela-roja.jpg
+  maiz.jpg
+  guandul.jpg
+  batata.jpg
+  yuca.jpg
+  mani.jpg
+  aji-cubanela.jpg
+  auyama.jpg
+
+Recomendación: fotos horizontales de unos 900 x 560 píxeles y menos de 200 KB.
+Si falta alguna, la tarjeta muestra el ícono del rubro.
+
+Otras imágenes de la app (en la carpeta de arriba, public/imagenes/):
+  campos-cosecha.jpg     -> foto grande del inicio (horizontal, unos 1200 x 900)
+  logo-horizontal.png    -> logo del encabezado
+  logo-negativo.png      -> logo blanco del pie de página
+  logo-icono.png         -> ícono de la pestaña del navegador
