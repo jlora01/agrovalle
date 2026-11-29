@@ -126,8 +126,8 @@ El proyecto está preparado para desplegarse como **un solo servicio web** en Re
 
 Los pasos detallados para GitHub, las etiquetas por hito y Render están en **COMO-SUBIR.md**.
 
-Enlace de la aplicación desplegada: _(completar al desplegar)_
-Repositorio: _(completar con el enlace de GitHub)_
+Enlace de la aplicación desplegada: _(pendiente de publicar en Render; mientras tanto se ejecuta en local con las instrucciones de arriba)_
+Repositorio: https://github.com/jlora01/agrovalle
 
 ## Datos y persistencia
 
