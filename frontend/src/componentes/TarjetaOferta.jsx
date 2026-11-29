@@ -1,17 +1,27 @@
 // <TarjetaOferta>: muestro una oferta de cosecha. Es reutilizable: la uso en el listado
 // y decido qué botones mostrar según las props que me pasen (pedir, editar, eliminar).
+import { useState } from 'react';
 import { Insignia } from './Comunes.jsx';
 import { pesos, fecha } from '../api.js';
 
-// Si la oferta no tiene foto, muestro un ícono según el rubro para que la tarjeta no quede vacía.
+// Foto general de cada rubro: la busco en public/imagenes/rubros/. Si el productor subió su propia
+// foto, uso esa primero. Si no hay ninguna de las dos, muestro un ícono para que la tarjeta no quede vacía.
+const FOTOS_RUBRO = {
+  'Habichuela roja': 'habichuela-roja.jpg', 'Maíz': 'maiz.jpg', 'Guandul': 'guandul.jpg', 'Batata': 'batata.jpg',
+  'Yuca': 'yuca.jpg', 'Maní': 'mani.jpg', 'Ají cubanela': 'aji-cubanela.jpg', 'Auyama': 'auyama.jpg'
+};
 const ICONOS = { 'Habichuela roja': '🫘', 'Maíz': '🌽', 'Guandul': '🫛', 'Batata': '🍠', 'Yuca': '🥔', 'Maní': '🥜', 'Ají cubanela': '🫑', 'Auyama': '🎃' };
 
 export default function TarjetaOferta({ oferta, onPedir, onEditar, onEliminar }) {
   const titulo = `oferta-${oferta.id}-titulo`;
+  // Guardo cuántas fotos fallaron al cargar para pasar a la siguiente opción (foto propia → foto del rubro → ícono).
+  const [fallos, setFallos] = useState(0);
+  const opciones = [oferta.imagenUrl, FOTOS_RUBRO[oferta.rubro] && `/imagenes/rubros/${FOTOS_RUBRO[oferta.rubro]}`].filter(Boolean);
+  const foto = opciones[fallos];
   return (
     <article className="tarjeta tarjeta-oferta" aria-labelledby={titulo}>
-      {oferta.imagenUrl ? (
-        <img src={oferta.imagenUrl} alt={`Foto de ${oferta.rubro} ofrecido por ${oferta.productor?.nombre}`} className="foto-oferta" loading="lazy" />
+      {foto ? (
+        <img src={foto} alt={`Foto de ${oferta.rubro} ofrecido por ${oferta.productor?.nombre}`} className="foto-oferta" loading="lazy" onError={() => setFallos(fallos + 1)} />
       ) : (
         <div className="foto-oferta foto-oferta-icono" aria-hidden="true">{ICONOS[oferta.rubro] || '🌱'}</div>
       )}
